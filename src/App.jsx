@@ -39,12 +39,19 @@ function App() {
       complexity: 3,
       tech: ['HTML', 'CSS', 'JS','API']
     },
-    { 
-      title: 'WTWR(what to wear)', 
-      description: 'A fully deployed weather-clothing app with responsive frontend and solid backend mechanics.', 
+    {
+      title: 'WTWR(what to wear)',
+      description: 'A fully deployed weather-clothing app with responsive frontend and solid backend mechanics.',
       url: 'https://wtwr.homeonthewater.com/',
       complexity: 3,
       tech: ['HTML', 'CSS', 'JS', 'React', 'Express', 'Node.js', 'API', 'MongoDB']
+    },
+    {
+      title: 'Dev Services Showcase',
+      description: 'A React-based showcase of tiered web development service packages with live example demos for each tier.',
+      url: 'https://chris2fair88.github.io/dev-services-showcase/',
+      complexity: 3,
+      tech: ['HTML', 'CSS', 'JS', 'React']
     }
   ]
 
