@@ -52,6 +52,13 @@ function App() {
       url: 'https://chris2fair88.github.io/dev-services-showcase/',
       complexity: 3,
       tech: ['HTML', 'CSS', 'JS', 'React']
+    },
+    {
+      title: 'Tempo',
+      description: 'A mock scheduling app for in-home music lessons, paired with a custom MCP server so an AI assistant can query the same schedule data directly — a showcase of custom AI integration.',
+      url: 'https://chris2fair88.github.io/tempo/',
+      complexity: 3,
+      tech: ['HTML', 'CSS', 'JavaScript', 'MCP']
     }
   ]
 
